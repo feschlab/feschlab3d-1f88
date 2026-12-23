@@ -94,6 +94,8 @@
          outre globales comme les représentations, pas propres à une chaîne. -->
     <div class="sec" id="interSec" hidden style="margin-top:12px;">Interactions</div>
     <div id="interactions"></div>
+    <div class="sec" id="chargesSec" hidden style="margin-top:12px;">Étiquettes</div>
+    <div id="chargesIci"></div>
     <div class="sec" style="margin-top:12px;">Chaînes</div>
     <div id="allbtns">
       <button id="showAll">Tout afficher</button>
@@ -176,7 +178,7 @@
   });
 })();
 </script>
-<script type="application/json" id="donnees">{"modele": "model.glb", "spec": {"chains": [{"key": "cofactor~A", "family": "cofactor", "chain": "A", "label": "A · RET", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "cofactor~B", "family": "cofactor", "chain": "B", "label": "B · RET", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "ion~A", "family": "ion", "chain": "A", "label": "A · HG, ZN", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "ion~B", "family": "ion", "chain": "B", "label": "B · HG, ZN", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "protein~A", "family": "protein", "chain": "A", "label": "A · RHODOPSIN", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "protein~B", "family": "protein", "chain": "B", "label": "B · RHODOPSIN", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "sugar~C", "family": "sugar", "chain": "C", "label": "C · 2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "sugar~D", "family": "sugar", "chain": "D", "label": "D · 2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "sugar~E", "family": "sugar", "chain": "E", "label": "E · alpha-D-mannopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}, {"key": "sugar~F", "family": "sugar", "chain": "F", "label": "F · 2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.72458680438919, "esp_min_kt": -346.8474462821323, "esp_max_kt": 303.10399881987473}], "reps": ["cartoon", "bs", "surf", "esp"]}}</script>
+<script type="application/json" id="donnees">{"modele": "model.glb", "spec": {"chains": [{"key": "cofactor~A", "family": "cofactor", "chain": "A", "label": "A · RET", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "cofactor~B", "family": "cofactor", "chain": "B", "label": "B · RET", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "ion~A", "family": "ion", "chain": "A", "label": "A · HG, ZN", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "ion~B", "family": "ion", "chain": "B", "label": "B · HG, ZN", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "protein~A", "family": "protein", "chain": "A", "label": "A · RHODOPSIN", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "protein~B", "family": "protein", "chain": "B", "label": "B · RHODOPSIN", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "sugar~C", "family": "sugar", "chain": "C", "label": "C · 2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "sugar~D", "family": "sugar", "chain": "D", "label": "D · 2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "sugar~E", "family": "sugar", "chain": "E", "label": "E · alpha-D-mannopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}, {"key": "sugar~F", "family": "sugar", "chain": "F", "label": "F · 2-acetamido-2-deoxy-beta-D-glucopyranose-(1-4)-2-acetamido-2-deoxy-beta-D-glucopyranose", "esp_scale_kt": 16.691116876034535, "esp_min_kt": -306.4210471531432, "esp_max_kt": 342.16094521150376}], "reps": ["cartoon", "bs", "surf", "esp"], "charges": {"ion~A": [[56.64, 8.504, 2.454, 2, 0.43], [76.36, 7.313, 5.567, 2, 0.43], [67.317, 27.092, 18.453, 2, 0.43], [59.837, -1.557, -24.657, 2, 0.43], [62.444, 19.837, 23.31, 2, 0.43]], "ion~B": [[37.238, 8.979, 13.041, 2, 0.43], [17.807, 11.755, 13.033, 2, 0.43], [28.517, 31.198, -1.046, 2, 0.43], [35.333, -1.002, 39.415, 2, 0.43], [45.731, 9.445, 45.851, 2, 0.43]], "protein~B": [[52.127, -7.41, 40.963, 1, 0.43], [45.829, 3.724, 42.937, -1, 0.43], [57.76, -10.003, 36.458, 1, 0.43], [62.144, 2.102, 39.143, 1, 0.43], [58.626, 10.825, 40.177, -1, 0.43], [60.615, -1.723, 20.583, -1, 0.43], [27.888, 35.412, -0.296, 1, 0.43], [21.545, 35.939, -1.45, 1, 0.43], [27.998, 35.427, 9.353, 1, 0.43], [45.748, 13.672, 26.191, -1, 0.43], [19.719, 20.454, 11.116, -1, 0.43], [18.329, 18.335, 6.666, 1, 0.43], [9.89, 17.127, 4.642, 1, 0.43], [23.489, 35.693, 12.371, -1, 0.43], [44.661, 7.257, 41.036, 1, 0.43], [42.55, 5.371, 29.033, -1, 0.43], [42.137, 6.04, 37.349, -1, 0.43], [35.023, 3.865, 47.865, -1, 0.43], [43.468, 8.714, 48.749, -1, 0.43], [32.211, 1.212, 42.481, -1, 0.43], [10.044, 19.261, -4.292, 1, 0.43], [17.515, 21.407, 3.974, -1, 0.43], [17.13, 9.33, 2.518, 1, 0.43], [22.438, 12.962, -1.132, -1, 0.43], [20.536, 7.44, 0.471, 1, 0.43], [37.418, 9.713, 15.029, -1, 0.43], [50.011, -8.203, 32.27, -1, 0.43], [44.839, 12.209, 22.972, 1, 0.43], [27.977, 20.243, -7.421, 1, 0.43], [34.61, 17.324, -4.362, 1, 0.43], [28.864, 29.322, -0.165, -1, 0.43], [39.823, 37.5, -9.009, 1, 0.43]], "protein~A": [[43.958, -5.98, -27.758, 1, 0.43], [52.047, 3.411, -28.638, -1, 0.43], [37.384, -9.26, -28.24, 1, 0.43], [35.113, 8.219, -27.986, 1, 0.43], [41.902, 14.282, -27.773, -1, 0.43], [33.45, 1.824, -9.185, -1, 0.43], [70.498, 36.15, 6.654, 1, 0.43], [76.098, 30.868, 17.946, 1, 0.43], [69.866, 32.044, 7.794, 1, 0.43], [51.173, 14.16, -11.673, -1, 0.43], [76.447, 17.534, 7.886, -1, 0.43], [76.614, 13.037, 11.86, 1, 0.43], [90.417, 6.402, 14.927, 1, 0.43], [86.352, 19.85, 13.745, 1, 0.43], [77.086, 31.021, 5.798, -1, 0.43], [53.809, 7.776, -25.905, 1, 0.43], [53.612, 6.072, -14.138, -1, 0.43], [55.375, 6.754, -23.491, -1, 0.43], [60.627, 1.201, -33.517, -1, 0.43], [59.932, 6.353, -35.936, -1, 0.43], [63.943, -2.32, -23.845, -1, 0.43], [78.028, 7.446, 4.194, -1, 0.43], [78.581, -1.65, 19.563, 1, 0.43], [72.453, -3.299, 13.606, -1, 0.43], [79.547, 9.649, 21.506, 1, 0.43], [77.198, 16.861, 14.21, -1, 0.43], [78.772, 7.358, 18.585, 1, 0.43], [68.663, 15.761, 18.65, -1, 0.43], [65.917, 4.824, 17.734, 1, 0.43], [43.564, -7.923, -18.448, -1, 0.43], [51.283, 12.449, -8.206, 1, 0.43], [65.596, 20.014, 24.184, 1, 0.43], [63.047, 17.552, 20.747, 1, 0.43], [66.556, 27.562, 16.345, -1, 0.43], [60.817, 39.42, 22.952, 1, 0.43], [90.145, 31.762, 16.624, -1, 0.43]]}}}</script>
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -436,6 +438,66 @@ function poserLesImposteurs(root, gltf) {
   }
   return marquees.length;
 }
+const TAILLE_DU_SIGNE = 0.8;                    // Å : le diamètre du rond
+const AVANCE_DU_SIGNE = 1.5;                    // Å : vers l'œil, devant les atomes liés au sien
+const COULEUR_DU_SIGNE = { positif: '#1547c0', negatif: '#c01818' };
+
+// Le rond et son signe. Les barres sont dessinées, pas écrites : centrées quelle que soit la police.
+function matiereDuSigne(q) {
+  const toile = document.createElement('canvas');
+  toile.width = toile.height = 128;
+  const c = toile.getContext('2d'), couleur = q > 0 ? COULEUR_DU_SIGNE.positif : COULEUR_DU_SIGNE.negatif;
+  c.fillStyle = '#ffffff'; c.strokeStyle = couleur; c.lineWidth = 12;
+  c.beginPath(); c.arc(64, 64, 57, 0, 2 * Math.PI); c.fill(); c.stroke();
+  c.fillStyle = couleur;
+  const seul = Math.abs(q) === 1, x = seul ? 64 : 88, bras = seul ? 32 : 19, demi = seul ? 8 : 6;
+  c.fillRect(x - bras, 64 - demi, 2 * bras, 2 * demi);
+  if (q > 0) c.fillRect(x - demi, 64 - bras, 2 * demi, 2 * bras);
+  if (!seul) {
+    c.font = '700 72px system-ui, -apple-system, Segoe UI, Roboto, sans-serif';
+    c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillText(String(Math.abs(q)), 42, 68);
+  }
+  const carte = new THREE.CanvasTexture(toile);
+  carte.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.PointsMaterial({ map: carte, alphaTest: 0.5, toneMapped: false,
+    size: TAILLE_DU_SIGNE / Math.tan(camera.fov * Math.PI / 360) });
+  m.onBeforeCompile = (shader) => {
+    shader.vertexShader = 'attribute float rayon;\n' + shader.vertexShader
+      .replace('#include <project_vertex>', '#include <project_vertex>\n'
+        + 'mvPosition.xyz += vec3( vec2( 0.7071 * ( rayon + ' + (TAILLE_DU_SIGNE / 2).toFixed(3) + ' ) ), '
+        + AVANCE_DU_SIGNE.toFixed(3) + ' );\n'
+        + 'gl_Position = projectionMatrix * mvPosition;');
+  };
+  m.customProgramCacheKey = () => 'feschlab3d-charges';
+  return m;
+}
+
+// { calque: [Points, …] } — `charges` : { calque: [[x, y, z, charge, rayon de la bille], …] }, celles du sidecar.
+// Une charge illisible n'est pas dessinée. Les signes sont posés sous `racine`, dont ils suivent l'orientation.
+function poserLesCharges(racine, charges) {
+  const poses = Object.create(null), matieres = new Map();
+  for (const calque of Object.keys(charges || {})) {
+    const parCharge = new Map();
+    for (const e of charges[calque]) {
+      if (!Array.isArray(e) || e.length !== 5 || !e.every(Number.isFinite)
+          || !e[3] || !Number.isInteger(e[3])) continue;
+      if (!parCharge.has(e[3])) parCharge.set(e[3], []);
+      parCharge.get(e[3]).push(e);
+    }
+    if (!parCharge.size) continue;
+    poses[calque] = [...parCharge].map(([q, liste]) => {
+      if (!matieres.has(q)) matieres.set(q, matiereDuSigne(q));
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.Float32BufferAttribute(liste.flatMap(e => e.slice(0, 3)), 3));
+      g.setAttribute('rayon', new THREE.Float32BufferAttribute(liste.map(e => e[4]), 1));
+      const signes = new THREE.Points(g, matieres.get(q));
+      racine.add(signes);
+      return signes;
+    });
+  }
+  return poses;
+}
 
 // L'adresse du modèle et son sidecar viennent du bloc de données : des DONNÉES, jamais du code.
 // Lues SANS HÉRITAGE (`_en_bloc_de_donnees`) : chaque objet du bloc est sans prototype, si bien
@@ -614,6 +676,9 @@ function partenaireMontre(partenaire) {
   return partenaire == null || !byGroup[partenaire] || calqueMontreSesAtomes(partenaire);
 }
 
+let charges = Object.create(null);        // group -> les signes de ses charges (`poserLesCharges`)
+let chargesOn = true;                     // la case « Charges formelles »
+
 function applyVisibility() {
   const atomes = duBallAndStickEstMontre();   // calculé UNE fois par passe
   for (const m of meshes) {
@@ -626,6 +691,21 @@ function applyVisibility() {
     // le calque qu'elle nomme montre ses atomes (JP, 12/12).
     m.o.visible = repOn && (chainEnabled[m.group] !== false) && partenaireMontre(m.partenaire);
   }
+  // Un signe se montre avec les ATOMES de son calque : en ruban, il n'aurait rien à désigner.
+  for (const g of Object.keys(charges))
+    for (const s of charges[g]) s.visible = chargesOn && calqueMontreSesAtomes(g);
+}
+
+// La case « Charges formelles », cochée — posée seulement quand le modèle en porte.
+function buildCharges() {
+  if (!Object.keys(charges).length) return;
+  document.getElementById('chargesSec').hidden = false;
+  const row = document.createElement('label'); row.className = 'chain';
+  const cb = document.createElement('input'); cb.type = 'checkbox'; cb.id = 'charges'; cb.checked = true;
+  cb.addEventListener('change', () => { chargesOn = cb.checked; applyVisibility(); });
+  row.appendChild(cb);
+  row.appendChild(document.createTextNode(' Charges formelles'));
+  document.getElementById('chargesIci').appendChild(row);
 }
 
 function buildInteractions() {
@@ -704,7 +784,9 @@ loader.load(DONNEES.modele, (gltf) => {
   orienterSelonSesAxes(root);
   root.traverse(o => { if (o.isMesh) ranger(o, nomBrut(o, gltf)); });
   fit(root);
+  charges = poserLesCharges(root, SPEC.charges);          // après le cadrage, qui est celui des atomes
   buildReps();
+  buildCharges();
   buildInteractions();
   buildChains();
   setOpacity(document.getElementById('opacity').value / 100);
